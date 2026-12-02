@@ -1,0 +1,10 @@
+{
+  "name": "Remix World Clash 2026",
+  "description": "International cricket text broadcast game with T20 World Cup, World Test Championship, separate T20 and Test Playing XIs, and 1v1 online play.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
